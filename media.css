@@ -1,0 +1,51 @@
+@media (max-width: 412px) {
+
+    body {
+        margin: 0 auto;
+        max-width: 412px;
+        box-sizing: border-box;
+    }
+
+    /* Hide desktop links */
+    .nav-detail {
+        display: none;
+    }
+
+    /* Show dropdown */
+    .Select {
+        display: block;
+        
+        margin-top: 10px;
+    }
+
+    /* Bigger text for mobile */
+    .details-nav h2 {
+        font-size: 30px;
+    }
+
+    .details-nav p {
+        font-size: 15px;
+    }
+
+    /* One column layout */
+    .main-profile {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 80%;
+        height: 500px;
+        margin: 0 auto;
+    }
+    /* Hide desktop nav links */
+    .nav-detail {
+        display: none;
+    }
+
+    /* Show hamburger icon */
+    .hamburger {
+        display: block;
+    }
+}

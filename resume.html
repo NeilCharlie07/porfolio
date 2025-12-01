@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume – Neil Charlie</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+</head>
+
+<body class="font-serif bg-white">
+
+     <!-- Responsive Container -->
+    <div class="
+        mx-auto
+        w-full
+        max-w-[412px]
+        sm:max-w-[640px]
+        md:max-w-[768px]
+        lg:max-w-[1024px]
+        xl:max-w-[1280px]
+        2xl:max-w-[1536px]
+        bg-white 
+        min-h-screen 
+        shadow
+    ">
+
+        <!-- NAVIGATION -->
+        <nav class="flex justify-between items-center p-3 border-b border-gray-200">
+
+            <!-- Logo + Title -->
+            <div class="flex items-center">
+                <a href="index.html"  class="cursor-pointer">
+                    <div class="flex items-center">
+                <h2 class="text-[32px] px-[8px] font-bold">Neil Charlie</h2>
+                </a>
+                        
+                
+            </div>
+                <p class="text-[16px] sm:text-[18px] px-[6px] border-l border-gray-400">Portfolio</p>
+            </div>
+
+            <!-- Desktop nav -->
+            <div class="hidden lg:flex gap-2">
+                <a href="certificate.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Certificate's</a>
+                <a href="project.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Project's</a>
+                <a href="skills.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Contact</a>
+                <a href="resume.html" class="text-[18px] px-[5px] font-[500] text-sky-600">Resume</a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <div class="lg:hidden cursor-pointer text-2xl" onclick="toggleMenu()">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden flex-col bg-gray-100 p-4 text-center rounded-lg gap-3 lg:hidden mx-3 mt-2">
+            <a href="certificate.html" class="block py-1 hover:bg-sky-100">Certificates</a>
+            <a href="project.html" class="block py-1 hover:bg-sky-100">Projects</a>
+            <a href="skills.html" class="block py-1 hover:bg-sky-100">Contact</a>
+            <a href="resume.html" class="block py-1 hover:bg-sky-100">Resume</a>
+        </div>
+        <!-- RESUME CONTENT -->
+        <section class="p-6">
+
+            <!-- Header -->
+            <div class="flex flex-col lg:flex-row gap-6">
+
+                <!-- Photo (blurred for webpage) -->
+                <img src="1x1.png"
+                class="w-[150px] h-[150px] object-cover rounded-lg shadow mx-auto lg:mx-0"
+                alt="Profile">
+
+
+                <!-- Info -->
+                <div class="flex-1 text-center lg:text-left">
+                    <h1 class="text-3xl font-bold text-sky-700">NEIL CHARLIE F. REBENQUE</h1>
+
+                    <div class="text-gray-700 mt-2 space-y-1">
+                        <p>📩 <a href="mailto:neilcharlierebenque@example.com" target="_blank" class="">neilcharlierebenque@gmail.com</a></p>
+                        <p>📘 <a href="https://www.facebook.com/charlierebenque26" target="_blank"  class="">facebook.com/Neil Charlie</a></p>
+                        <p>💼 <a href="https://github.com/NeilCharlie07"  target="_blank"  class="">github.com/NeilCharlie07</a></p>
+                        
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Objective -->
+            <div class="mt-8">
+                <h2 class="font-bold text-sky-700 text-xl mb-2">OBJECTIVE</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    Motivated Information Systems student seeking an On-the-Job Training opportunity to apply skills 
+                    in programming, networking, and computer systems, while gaining industry experience and enhancing 
+                    problem-solving and technical expertise.
+                </p>
+            </div>
+
+            <!-- Education -->
+            <div class="mt-8">
+                <h2 class="font-bold text-sky-700 text-xl mb-2">EDUCATION</h2>
+                <div class="bg-gray-100 p-4 rounded shadow-sm">
+                    <h3 class="font-semibold">Bachelor of Science in Information Systems</h3>
+                    <p class="text-sm text-gray-700">Dr. Filemon C. Aguilar Memorial College of Las Piñas (2022 – Present)</p>
+                    <p class="text-sm italic text-gray-500">Expected Graduation: 2026</p>
+                </div>
+            </div>
+
+            <!-- Projects -->
+            <div class="mt-8">
+                <h2 class="font-bold text-sky-700 text-xl mb-2">PROJECTS</h2>
+
+                <ul class="space-y-4 text-gray-700">
+
+                    <li>
+                        <strong>Library Management System (Holy Rosary Academy)</strong><br>
+                        <span class="text-sm">
+                            Developed a full-stack system to streamline book inventory and student borrowing, using HTML, CSS, JavaScript, PHP, and MySQL.
+                        </span>
+                    </li>
+
+                    <li>
+                        <strong>Ordering Management System (Don G. Pastillan)</strong><br>
+                        <span class="text-sm">
+                            Designed and implemented a digital ordering system to improve request processing using HTML, CSS, JavaScript, PHP, and MySQL.
+                        </span>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Technical Skills -->
+            <div class="mt-8">
+                <h2 class="font-bold text-sky-700 text-xl mb-2">TECHNICAL SKILLS</h2>
+
+                <ul class="list-disc pl-6 text-gray-700 space-y-1">
+                    <li><strong>Programming & Development:</strong> HTML, CSS, JavaScript, PHP,Arduino</li>
+                    <li><strong>Database Management:</strong> MySQL</li>
+                    <li><strong>Software & Tools:</strong> MS Office, Canva, Photoshop</li>
+                    <li><strong>Core Competencies:</strong> Troubleshooting, Communication, Team Collaboration</li>
+                </ul>
+            </div>
+
+            <!-- Additional Information -->
+            <div class="mt-8">
+                <h2 class="font-bold text-sky-700 text-xl mb-2">ADDITIONAL INFORMATION</h2>
+                <ul class="list-disc pl-6 text-gray-700 space-y-1">
+                    <li>Strong critical thinking and adaptability in technical environments.</li>
+                    <li>Committed to continuous learning in emerging technologies.</li>
+                </ul>
+            </div>
+
+           
+
+            <!-- Download Button -->
+            <div class="text-center mt-10">
+                <a href="RESUME - REBENQUE, NEIL CHARLIE (1).pdf" download
+                    class="bg-sky-600 text-white px-6 py-2 rounded-lg shadow hover:bg-sky-700 transition inline-block">
+                    <i class="fa-solid fa-download mr-2"></i> Download CV
+                </a>
+            </div>
+
+        </section>
+
+        <footer class="text-center py-6 text-gray-500 text-sm">
+            © 2025 Neil Charlie — All Rights Reserved.
+        </footer>
+
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const icon = document.getElementById('menuIcon');
+            menu.classList.toggle('hidden');
+
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neil Charlie</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+
+    <!-- Cursor Blink for typing animation -->
+    <style>
+        #typingHeader::after {
+            content: "|";
+            margin-left: 5px;
+            animation: blink .7s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            50%, 100% { opacity: 0; }
+        }
+    </style>
+</head>
+
+<body class="font-serif bg-white">
+
+    <!-- RESPONSIVE CONTAINER (Mobile = 412px, Larger screens expand) -->
+    <div class="
+        mx-auto 
+        w-full 
+        max-w-[412px] 
+        sm:max-w-[640px]
+        md:max-w-[768px]
+        lg:max-w-[1024px]
+        xl:max-w-[1280px]
+        2xl:max-w-[1536px]
+        bg-white 
+        min-h-screen 
+        shadow
+    ">
+
+        <!-- NAVIGATION -->
+        <nav class="flex justify-between items-center p-3 border-b border-gray-200">
+
+            <!-- Logo + Title -->
+            <div class="flex items-center">
+                <a href="index.html"  class="cursor-pointer">
+                    <div class="flex items-center">
+                <h2 class="text-[32px] px-[8px] font-bold">Neil Charlie</h2>
+                </a>
+                        
+                
+            </div>
+                <p class="text-[16px] sm:text-[18px] px-[6px] border-l border-gray-400">Portfolio</p>
+            </div>
+
+            <!-- Desktop nav -->
+            <div class="hidden lg:flex gap-2">
+                <a href="certificate.html" class="text-[18px] px-[5px] font-[500] text-sky-600">Certificate's</a>
+                <a href="project.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Project's</a>
+                <a href="skills.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Contact</a>
+                <a href="resume.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Resume</a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <div class="lg:hidden cursor-pointer text-2xl" onclick="toggleMenu()">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" 
+            class="hidden flex-col bg-gray-100 p-4 text-center rounded-lg gap-3 lg:hidden mx-3 mt-2">
+            <a href="certificate.html" class="block py-1 hover:bg-sky-100">Certificate's</a>
+            <a href="project.html" class="block py-1 hover:bg-sky-100">Project's</a>
+            <a href="skills.html" class="block py-1 hover:bg-sky-100">Contact</a>
+            <a href="resume.html" class="block py-1 hover:bg-sky-100">Resume</a>
+        </div>
+
+        <!-- CERTIFICATES SECTION -->
+        <section class="p-4" id="certificates" data-aos="fade-up">
+
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4 text-sky-600 text-center my-5">
+                Certificates
+            </h2>
+
+            <div class="
+                grid 
+                grid-cols-1 
+                sm:grid-cols-2 
+                md:grid-cols-2 
+                lg:grid-cols-3 
+                xl:grid-cols-3 
+                2xl:grid-cols-4 
+                gap-6
+            ">
+
+                <!-- CARD 1 -->
+                <div class="bg-gray-100 p-4 rounded-lg shadow-sm hover:shadow-lg transition">
+                    <img src="cartificate1.jpeg"
+                        class="rounded-lg mb-2 w-full h-[250px] md:h-[230px] lg:h-[220px] xl:h-[200px] 2xl:h-[220px] object-cover">
+                    <h3 class="font-bold text-lg">Web Development Fundamentals</h3>
+                    <p class="text-gray-600 text-sm">
+                        Completed HTML, CSS, JS fundamentals.
+                    </p>
+                    <a href="https://icreatechs.com/verify-certificate/CERT-0280A63C" target="_blank"
+                        class="block mt-3 text-center bg-sky-500 text-white py-1 rounded-lg hover:bg-sky-600 transition">
+                        View Certificate
+                    </a>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="bg-gray-100 p-4 rounded-lg shadow-sm hover:shadow-lg transition">
+                    <img src="certificate.jpeg"
+                        class="rounded-lg mb-2 w-full h-[250px] md:h-[230px] lg:h-[220px] xl:h-[200px] 2xl:h-[220px] object-cover">
+                    <h3 class="font-bold text-lg">Introduction To C++</h3>
+                    <p class="text-gray-600 text-sm">
+                        Completed fundamentals of C++ syntax, variables, loops, functions & OOP basics.
+                    </p>
+                    <a href="Certificate .pdf" target="_blank"
+                        class="block mt-3 text-center bg-sky-500 text-white py-1 rounded-lg hover:bg-sky-600 transition">
+                        View Certificate
+                    </a>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="bg-gray-100 p-4 rounded-lg shadow-sm hover:shadow-lg transition">
+                    <img src="javascript.png"
+                        class="rounded-lg mb-2 w-full h-[250px] md:h-[230px] lg:h-[220px] xl:h-[200px] 2xl:h-[220px] object-cover">
+                    <h3 class="font-bold text-lg">JavaScript Development Mastery</h3>
+                    <p class="text-gray-600 text-sm">
+                        Learned advanced JavaScript techniques, enabling the creation of dynamic, interactive, and responsive web applications.
+                    </p>
+                    <a href="https://icreatechs.com/verify-certificate/CERT-E6B9C4FE" target="_blank"
+                        class="block mt-3 text-center bg-sky-500 text-white py-1 rounded-lg hover:bg-sky-600 transition">
+                        View Certificate
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="text-center py-6 text-gray-500 text-sm">
+            © 2025 Neil Charlie — All Rights Reserved.
+        </footer>
+
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <!-- JS: Hamburger -->
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("menuIcon");
+
+            menu.classList.toggle("hidden");
+
+            if (icon.classList.contains("fa-bars")) {
+                icon.classList.replace("fa-bars", "fa-times");
+            } else {
+                icon.classList.replace("fa-times", "fa-bars");
+            }
+        }
+    </script>
+
+</body>
+</html>

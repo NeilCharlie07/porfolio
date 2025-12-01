@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neil Charlie</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+
+</head>
+<style>
+#typingHeader::after {
+    content: "|";
+    margin-left: 5px;
+    animation: blink .7s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+</style>
+
+<body class="font-serif bg-[#fafafa] bg-white">
+
+    <!-- 412px Container Wrapper -->
+    <div class="w-full 
+    max-w-[412px]       
+    sm:max-w-[500px]
+    md:max-w-[650px]
+    lg:max-w-[900px]
+    xl:max-w-[1200px]
+    2xl:max-w-[1400px]
+    mx-auto bg-white  " >
+
+        <!-- NAVIGATION -->
+        <nav class="flex justify-between items-center p-3">
+
+            <!-- Logo + Title -->
+            <div class="flex items-center">
+                <h2 class="text-[32px] px-[8px] font-bold">Neil Charlie</h2>
+                <p class="text-[20px] px-[5px] border-l border-gray-400">Portfolio</p>
+            </div>
+
+            <!-- Desktop nav -->
+            <div class="hidden lg:flex gap-2">
+                <a href="certificate.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Certificate's</a>
+                <a href="project.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Project's</a>
+                <a href="skills.html" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Contact</a>
+                <a href="" class="text-[18px] px-[5px] font-[500] hover:text-sky-600">Resume</a>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <div class="lg:hidden cursor-pointer text-2xl" onclick="toggleMenu()">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden flex-col bg-gray-100 p-4 text-center rounded-lg gap-3 lg:hidden mx-3">
+            <a href="certificate.html" class="block py-1 hover:bg-sky-100">Certificate's</a>
+            <a href="project.html" class="block py-1 hover:bg-sky-100">Project's</a>
+            <a href="skills.html" class="block py-1 hover:bg-sky-100">Contact</a>
+            <a href="" class="block py-1 hover:bg-sky-100">Resume</a>
+        </div>
+
+        <!-- MAIN PROFILE -->
+<div class="
+    grid 
+    grid-cols-1 
+    md:grid-cols-2 
+    items-start md:items-center 
+    gap-6 
+    p-4 
+    text-center 
+    md:min-h-screen 
+    md:max-h-screen 
+">
+
+    <div class="md:text-left" data-aos="fade-up">
+        <h1 id="typingHeader" 
+            class="text-sky-500 
+                   text-3xl sm:text-4xl md:text-5xl
+                   font-bold mb-3">
+        </h1>
+
+        <p id="typingPara" class="
+            text-[14px] sm:text-[15px] md:text-[16px]
+            leading-relaxed 
+            text-gray-700
+            max-w-[430px]
+            mx-auto md:mx-0
+        ">
+            HI I'm Neil Charlie Rebenque, a fourth-year student at 
+            Dr. Filemon C. Aguilar Memorial College of Las Piñas, pursuing 
+            a degree in Information Systems with a strong focus on 
+            web development. I am passionate about creating responsive 
+            and user-friendly websites that solve real-world problems.
+        </p>
+    </div>
+
+    <div class="flex justify-center md:justify-end" data-aos="fade-up">
+        <img src="979b0e32-226c-4567-bdc5-298d430470d2-removebg-preview.png" 
+            class="w-[200px] sm:w-[230px] md:w-[280px] lg:w-[320px] mx-auto"
+            alt="">
+    </div>
+
+</div>
+
+        <section class="p-4" data-aos="fade-up">
+    <h2 class="text-2xl font-bold mb-3 text-sky-600 text-center my-[20px]">Skills</h2>
+
+    <div class="
+    grid 
+    grid-cols-2 
+    sm:grid-cols-3 
+    md:grid-cols-3 
+    lg:grid-cols-4 
+    xl:grid-cols-5 
+    2xl:grid-cols-6 
+    gap-4 
+    text-center
+">
+
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">HTML</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">CSS</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">JavaScript</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">Tailwind CSS</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">PHP</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">MySQL</div>
+
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">Bootstrap</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">GitHub</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">Responsive Design</div>
+    <div class="py-3 bg-gray-100 rounded-lg shadow-sm transition hover:-translate-y-1 hover:shadow-lg hover:bg-sky-100">UI/UX Basics</div>
+
+    
+
+</div>
+</section>
+
+        
+        <footer class="text-center py-4 text-gray-500 text-sm">
+            © 2025 Neil Charlie — All Rights Reserved.
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+         AOS.init();
+        function toggleMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("menuIcon");
+
+            // show/hide dropdown
+            menu.classList.toggle("hidden");
+
+            // toggle icon
+            if (icon.classList.contains("fa-bars")) {
+                icon.classList.remove("fa-bars");
+                icon.classList.add("fa-times");
+            } else {
+                icon.classList.remove("fa-times");
+                icon.classList.add("fa-bars");
+            }
+        }
+
+        const text = "Front End Developer";
+let index = 0;
+let isDeleting = false;
+const speed = 90;         // typing speed
+const deleteSpeed = 50;   // deleting speed
+const delayBetweenLoops = 800; // delay before typing starts again
+
+function typeLoop() {
+    const header = document.getElementById("typingHeader");
+
+    if (!isDeleting) {
+        // TYPE letters
+        header.textContent = text.substring(0, index + 1);
+        index++;
+
+        if (index === text.length) {
+            // start deleting
+            isDeleting = true;
+            setTimeout(typeLoop, delayBetweenLoops);
+            return;
+        }
+    } else {
+        // DELETE letters
+        header.textContent = text.substring(0, index - 1);
+        index--;
+
+        if (index === 0) {
+            isDeleting = false;
+        }
+    }
+
+    setTimeout(typeLoop, isDeleting ? deleteSpeed : speed);
+}
+
+window.onload = typeLoop;
+    </script>
+
+</body>
+</html>
